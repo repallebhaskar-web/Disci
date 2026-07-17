@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Momentum</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Momentum</h1>
+<div class="card">
+<h2>Current Streak</h2>
+<div id="streak">0</div>
+<p>days</p>
+<button id="checkBtn">✓ I Completed Today</button>
+<button id="urgeBtn">I'm Having an Urge</button>
+</div>
+<div class="card">
+<h2>Progress</h2>
+<progress id="progress" value="0" max="30"></progress>
+<p id="progressText">0 / 30 Days</p>
+</div>
+</div>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('service-worker.js');}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

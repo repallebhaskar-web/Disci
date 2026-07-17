@@ -1,0 +1,8 @@
+body{background:#0f172a;color:#fff;font-family:-apple-system,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0}
+.container{width:min(420px,95vw)}
+.card{background:#1e293b;border-radius:18px;padding:20px;margin:18px 0}
+#streak{font-size:64px;text-align:center;color:#22c55e}
+button{width:100%;padding:14px;border:none;border-radius:12px;margin-top:10px}
+#checkBtn{background:#22c55e;color:#fff}
+#urgeBtn{background:#ef4444;color:#fff}
+progress{width:100%}
